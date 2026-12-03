@@ -1,8 +1,26 @@
 [
  {
+  "video_id": "e4AUQeb1ahU",
+  "title": "[鬼武者 WAY OF THE SWORD] [PS5]ナッツの剣の道 ラスボスさん？との戦い#12 [live]",
+  "channel": "ナッツ",
+  "url": "https://www.youtube.com/watch?v=e4AUQeb1ahU",
+  "views": 104,
+  "date": "2026-12-03",
+  "lang": "ja"
+ },
+ {
+  "video_id": "BbAdwV3om2U",
+  "title": "#03【己が剣の道】「鬼武者 Way of the Sword」【ひろぽんのゲームブック】",
+  "channel": "ひろぽんのゲームブック",
+  "url": "https://www.youtube.com/watch?v=BbAdwV3om2U",
+  "views": 86,
+  "date": "2026-12-02",
+  "lang": "ja"
+ },
+ {
   "video_id": "xeCWYNdHeEs",
   "title": "[鬼武者 WAY OF THE SWORD] [PS5]ナッツの剣の道 ラスボスさん？との戦い#11 [live]",
-  "channel": "ナッツ",
+  "channel": "",
   "url": "https://www.youtube.com/watch?v=xeCWYNdHeEs",
   "views": 77,
   "date": "2026-11-30",
@@ -13,16 +31,7 @@
   "title": "【鬼武者 Way of the Sword】Part.07 最終章:剣の道 攻略【Vtuber】",
   "channel": "いもけん / IMOKEN",
   "url": "https://www.youtube.com/watch?v=lxwYJCk6FNA",
-  "views": 86,
-  "date": "2026-11-30",
-  "lang": "ja"
- },
- {
-  "video_id": "NGOa4E4PLvg",
-  "title": "【鬼武者 Way of the Sword】Ep.10　剣の道の物語――宮本武蔵、最終決戦へ！",
-  "channel": "NAIN",
-  "url": "https://www.youtube.com/watch?v=NGOa4E4PLvg",
-  "views": 0,
+  "views": 87,
   "date": "2026-11-30",
   "lang": "ja"
  },
@@ -31,7 +40,7 @@
   "title": "【鬼武者 Way of the Sword】鬼の篭手 最大強化｜獄窓周回・怒伐天＆百穢の強化素材集め",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=QcFXSPhcKtA",
-  "views": 76,
+  "views": 80,
   "date": "2026-11-29",
   "lang": "ja"
  },
@@ -40,7 +49,7 @@
   "title": "【鬼武者 Way of the Sword】鬼殺 安定攻略 第三章｜他流試合～斬懐八坂の塔【毘沙門剣入手前攻略】",
   "channel": "にぎにぎチャンネル",
   "url": "https://www.youtube.com/watch?v=JybnAcs8SV8",
-  "views": 85,
+  "views": 87,
   "date": "2026-11-29",
   "lang": "ja"
  },
@@ -49,16 +58,7 @@
   "title": "[鬼武者 WAY OF THE SWORD] [PS5]ナッツの剣の道 #10 [live]",
   "channel": "ナッツ",
   "url": "https://www.youtube.com/watch?v=f4zYaKsRQCQ",
-  "views": 97,
-  "date": "2026-11-29",
-  "lang": "ja"
- },
- {
-  "video_id": "u0Y9L52MPXo",
-  "title": "【鬼武者 Way of the Sword】Ep.9　嵐山にて宿敵・巌流、そして道狂との激闘！",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=u0Y9L52MPXo",
-  "views": 22,
+  "views": 98,
   "date": "2026-11-29",
   "lang": "ja"
  },
@@ -72,21 +72,21 @@
   "lang": "ja"
  },
  {
-  "video_id": "3M-HQITVfe0",
-  "title": "【鬼武者 Way of the Sword】Ep.8　瘴気に覆われた洛東を浄化せよ！風神雷神との激闘",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=3M-HQITVfe0",
-  "views": 13,
-  "date": "2026-11-28",
-  "lang": "ja"
- },
- {
   "video_id": "IQkaDH9yA_k",
   "title": "【鬼武者 Way of the Sword】Part.06 嵐山そでしぐれ攻略【Vtuber】",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=IQkaDH9yA_k",
   "views": 61,
   "date": "2026-11-26",
+  "lang": "ja"
+ },
+ {
+  "video_id": "sPJks9hm6Xk",
+  "title": "【検証】兜付きボスは全員「弓一発」で頭が壊れるのか検証した結果！【鬼武者WS】",
+  "channel": "",
+  "url": "https://www.youtube.com/watch?v=sPJks9hm6Xk",
+  "views": 1203,
+  "date": "2026-11-25",
   "lang": "ja"
  }
 ]
