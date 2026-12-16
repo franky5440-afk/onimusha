@@ -1,10 +1,37 @@
 [
  {
+  "video_id": "LaE1amG24dg",
+  "title": "【鬼武者WS】剣の道「大鵺（おおぬえ）を斬る」に挑む！",
+  "channel": "",
+  "url": "https://www.youtube.com/watch?v=LaE1amG24dg",
+  "views": 0,
+  "date": "2026-12-16",
+  "lang": "ja"
+ },
+ {
+  "video_id": "zqEvJYlzzy8",
+  "title": "【鬼武者WS】剣の道「大鵺（おおぬえ）を斬る」に挑む！",
+  "channel": "6ch ROOM",
+  "url": "https://www.youtube.com/watch?v=zqEvJYlzzy8",
+  "views": 366,
+  "date": "2026-12-16",
+  "lang": "ja"
+ },
+ {
+  "video_id": "nf1hCnL7Mwg",
+  "title": "【鬼武者WS】今度こそ「鵺（ぬえ）」を斬る！リベンジ2戦目",
+  "channel": "",
+  "url": "https://www.youtube.com/watch?v=nf1hCnL7Mwg",
+  "views": 830,
+  "date": "2026-12-16",
+  "lang": "ja"
+ },
+ {
   "video_id": "j9oOJreyPDA",
   "title": "【鬼武者WS】『佐々木巌流』決戦！前回ボコられたリベンジなるか!?【鬼武者 Way of the Sword ボス戦】Part14",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=j9oOJreyPDA",
-  "views": 1,
+  "views": 11,
   "date": "2026-12-15",
   "lang": "ja"
  },
@@ -13,7 +40,7 @@
   "title": "No.1-7 「剣戟の基本～まとめ～」#鬼武者WS開発者が解説",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=eFPtvwxYIWo",
-  "views": 1181,
+  "views": 2214,
   "date": "2026-12-15",
   "lang": "ja"
  },
@@ -22,7 +49,7 @@
   "title": "No.1-6 「剣戟の基本～強敵への崩し一閃～」#鬼武者WS開発者が解説",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=8cN30H-OOk8",
-  "views": 1547,
+  "views": 3030,
   "date": "2026-12-15",
   "lang": "ja"
  },
@@ -31,7 +58,7 @@
   "title": "No.1-5 「剣戟の基本～力動ゲージの回復～」#鬼武者WS開発者が解説",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=-mrceoecc5g",
-  "views": 1690,
+  "views": 3285,
   "date": "2026-12-15",
   "lang": "ja"
  },
@@ -40,7 +67,7 @@
   "title": "No.1-8 「剣戟の基本～アクション補助機能～」#鬼武者WS開発者が解説",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=eD-6reFLsWY",
-  "views": 1444,
+  "views": 2188,
   "date": "2026-12-15",
   "lang": "ja"
  },
@@ -49,7 +76,7 @@
   "title": "No.1-1 「剣戟の基本～勝ち筋～」#鬼武者WS開発者が解説",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=THxJccn3p7A",
-  "views": 2122,
+  "views": 2884,
   "date": "2026-12-15",
   "lang": "ja"
  },
@@ -58,34 +85,7 @@
   "title": "No.1 「剣戟の基本」 #鬼武者WS開発者が解説",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=H-4XZjLKjxs",
-  "views": 16349,
-  "date": "2026-12-15",
-  "lang": "ja"
- },
- {
-  "video_id": "szlfy46AALs",
-  "title": "No.1-3 「剣戟の基本～体術と見切り回避～」#鬼武者WS開発者が解説",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=szlfy46AALs",
-  "views": 1441,
-  "date": "2026-12-15",
-  "lang": "ja"
- },
- {
-  "video_id": "rhl1pHNdYUk",
-  "title": "No.1-4 「剣戟の基本～掴み攻撃と掴み返し～」#鬼武者WS開発者が解説",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=rhl1pHNdYUk",
-  "views": 2185,
-  "date": "2026-12-15",
-  "lang": "ja"
- },
- {
-  "video_id": "sKkWpnFUnKg",
-  "title": "No.1-2 「剣戟の基本～武器攻撃と受け流し～」#鬼武者WS開発者が解説",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=sKkWpnFUnKg",
-  "views": 2025,
+  "views": 21582,
   "date": "2026-12-15",
   "lang": "ja"
  }
