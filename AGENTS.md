@@ -95,4 +95,5 @@ git add data/ && git -c core.editor=true rebase --continue && git push
 - `venv/`、`logs/`、`site/` 都不入 git
 - Hero 換圖規則見 `NELLI_HERO.md`：佔位可上線；Nelli 成品須 Frank 核准後才覆寫 `static/hero-onimusha.webp`
 - 攻略決策層（2026-12-18，照 nioh3 模式）：`build_site.py enrich()` 產出 `guides_all`／`category_stats`／影片 labels，只寫 site.json 不回寫 data/；enrich 顯示層以與 scraper 同步的關鍵字表重分類（舊 ja 資料誤標 weapon 的修正靠這層，改 `CATEGORIES` 時兩處一起改）
+- SEO 基礎包（2026-12-18）：head 的 meta/OG/JSON-LD 在 `templates/index.html`（canonical 固定 Pages 首頁）；`build_site.py` 產出 `site/robots.txt`、`site/sitemap.xml`、`site/llms.txt`，並把中文攻略前 50 筆預渲染注入 `<!--PRERENDER-->` 佔位（外部文字必須 escape、JS 載入後覆蓋）；攻略區初始不加 `hidden`，拿掉會讓預渲染列表與初次載入內容一起被藏起來
 - Hero 影片介面已預留（`static/hero.mp4`，poster 暫用 `hero-onimusha.webp` C2b 定稿圖）；影片檔放入前瀏覽器顯示 poster，`NELLI_HERO.md` 的換圖約束不變

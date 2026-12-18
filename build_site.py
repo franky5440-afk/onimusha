@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build static Pages artifact: merge JSON data + convert story MD → HTML JSON."""
+import html
 import json
 import re
 import shutil
@@ -183,6 +184,89 @@ def enrich(merged, today=None):
 
 
 
+# --- SEO 基礎包（robots / sitemap / llms.txt / 首頁預渲染） ---
+SITE_URL = "https://franky5440-afk.github.io/onimusha/"
+PRERENDER_LIMIT = 50
+PRERENDER_SNIPPET_CHARS = 80
+
+LLMS_TXT = """# 鬼武者：劍之道 攻略武庫 | Onimusha: Way of the Sword Guide Hub
+
+> 《鬼武者：劍之道》（Onimusha: Way of the Sword）攻略彙整站：每日自動收集全網攻略、影片與討論，整理成可依語言、分類、關鍵字與來源篩選的攻略庫。站址：https://franky5440-afk.github.io/onimusha/
+
+## 主要內容
+
+- 攻略庫：中文、English、日本語三語攻略彙整，分類涵蓋 Boss 攻略、配裝 Build、武器流派、收集要素、白金獎盃（成就）、流程任務、新手入門、情報更新與綜合；每筆含標題、摘要、來源與原站連結。
+- 熱門影片 TOP10 與最新影片：YouTube 攻略影片，同樣分中文、英文、日文三區。
+- 巴哈姆特討論區：鬼武者哈啦區（bsn=217）最新討論。
+- X 推文：含「鬼武者／Onimusha」的相關推文與官方帳號動態，分三語。
+- 劇情小說：原創敘事改寫的章回小說體長稿（非官方劇本，含劇透）。
+
+## 更新頻率
+
+每日更新（台北時間 08:00 由排程自動抓取並重新建置）；攻略庫為累積式，舊攻略不會被清空。
+"""
+
+
+def prerender_guides_html(guides_all, limit=PRERENDER_LIMIT):
+    """中文攻略前 N 筆的靜態 HTML，注入 site/index.html 供搜尋引擎與無 JS 環境閱讀。
+
+    JS 載入後 renderGuides() 會以完整列表重渲染覆蓋 #guideSections。
+    guides_all 已由 enrich() 依 found_date 新到舊排序。外部文字一律 escape，
+    非 http(s) 的 url 不做連結。
+    """
+    cards = []
+    for g in guides_all:
+        if g.get("lang") != "zh":
+            continue
+        title = html.escape(str(g.get("title") or ""), quote=True)
+        if not title:
+            continue
+        url = str(g.get("url") or "")
+        heading = (
+            f'<a href="{html.escape(url, quote=True)}" target="_blank" '
+            f'rel="noopener noreferrer">{title}</a>'
+            if url.startswith(("http://", "https://")) else title
+        )
+        snippet = str(g.get("snippet") or "").strip()
+        if len(snippet) > PRERENDER_SNIPPET_CHARS:
+            snippet = snippet[:PRERENDER_SNIPPET_CHARS].rstrip() + "…"
+        category_zh = g.get("category_zh") or CATEGORY_ZH.get(g.get("category"), "綜合")
+        cards.append(
+            '<article class="guide-card">'
+            f"<h4>{heading}</h4>"
+            f'<p class="snippet">{html.escape(snippet, quote=True)}</p>'
+            '<div class="card-foot">'
+            f'<span class="tag gold">{html.escape(str(category_zh), quote=True)}</span>'
+            f"<span>{html.escape(str(g.get('source') or ''), quote=True)}</span>"
+            "</div></article>"
+        )
+        if len(cards) >= limit:
+            break
+    if not cards:
+        return ""
+    return f'<div class="card-grid">{"".join(cards)}</div>'
+
+
+def write_seo_files(site_dir, today=None):
+    """寫出 robots.txt / sitemap.xml / llms.txt 到建置產物目錄。"""
+    today = today or date.today()
+    (site_dir / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n",
+        encoding="utf-8",
+    )
+    (site_dir / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <url>\n"
+        f"    <loc>{SITE_URL}</loc>\n"
+        f"    <lastmod>{today.isoformat()}</lastmod>\n"
+        "  </url>\n"
+        "</urlset>\n",
+        encoding="utf-8",
+    )
+    (site_dir / "llms.txt").write_text(LLMS_TXT, encoding="utf-8")
+
+
 def main():
     merged = {}
     for name in SECTIONS:
@@ -203,8 +287,14 @@ def main():
     (DATA / "story.json").write_text(story_payload, encoding="utf-8")
     (SITE / "data" / "story.json").write_text(story_payload, encoding="utf-8")
 
-    shutil.copy(BASE / "templates" / "index.html", SITE / "index.html")
+    template = (BASE / "templates" / "index.html").read_text(encoding="utf-8")
+    if "<!--PRERENDER-->" not in template:
+        raise RuntimeError("templates/index.html 缺少 <!--PRERENDER--> 佔位，無法注入預渲染攻略列表")
+    index_html = template.replace(
+        "<!--PRERENDER-->", prerender_guides_html(merged["guides_all"]), 1)
+    (SITE / "index.html").write_text(index_html, encoding="utf-8")
     shutil.copytree(BASE / "static", SITE / "static")
+    write_seo_files(SITE)
     print(
         f"site built: {len(merged['guides_all'])} guides, "
         f"{sum(len(merged[k]) for k in ('videos_hot_zh', 'videos_hot_en', 'videos_new_zh', 'videos_new_en'))} videos, "

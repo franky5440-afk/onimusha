@@ -79,6 +79,12 @@ onimusha/
     └── (縮圖不存放，前端直連 i.ytimg.com)
 ```
 
+## SEO
+
+- `templates/index.html` head 含 meta description、robots、canonical、Open Graph、Twitter Card 與 JSON-LD（WebSite）；canonical／OG 網址固定指向 Pages 首頁 `https://franky5440-afk.github.io/onimusha/`，本機 Flask 版共用同一份 head。
+- `build_site.py` 建置時另外產出 `site/robots.txt`、`site/sitemap.xml`（首頁 URL，lastmod 為建置日期）與 `site/llms.txt`（給 AI 助理讀的站台簡介），三者皆為建置產物、不入 git，隨 Pages artifact 一起部署。
+- 首頁預渲染：build 時把 `guides_all` 中文攻略前 50 筆（標題＋分類＋摘要截斷＋外連）注入 `site/index.html` 的 `<!--PRERENDER-->` 佔位，讓搜尋引擎與無 JS 環境直接讀得到攻略列表；JS 載入後照常重渲染覆蓋。Flask 本機版佔位為空，由 JS 渲染。
+
 ## GitHub Pages
 
 首次上線請在 repo Settings → Pages 將 Source 設為 **GitHub Actions**（本 repo 已附 `deploy.yml`）。MCP 無 Pages 設定 API 時需人工開一次。

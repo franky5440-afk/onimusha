@@ -4,6 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>鬼武者：劍之道 攻略武庫 | Onimusha: Way of the Sword Guide Hub</title>
+<meta name="description" content="鬼武者：劍之道 攻略武庫每日做攻略彙整，涵蓋 Boss 打法、配裝 Build、武器流派、收集要素、白金獎盃、流程任務與新手入門，並整理中文、English、日本語三語攻略、熱門影片、巴哈姆特討論與 X 推文，每日更新，查攻略不用再開十個分頁。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://franky5440-afk.github.io/onimusha/">
+<meta property="og:title" content="鬼武者：劍之道 攻略武庫 | Onimusha: Way of the Sword Guide Hub">
+<meta property="og:description" content="鬼武者：劍之道 攻略武庫每日做攻略彙整，涵蓋 Boss 打法、配裝 Build、武器流派、收集要素、白金獎盃、流程任務與新手入門，並整理中文、English、日本語三語攻略、熱門影片、巴哈姆特討論與 X 推文，每日更新，查攻略不用再開十個分頁。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://franky5440-afk.github.io/onimusha/">
+<meta property="og:image" content="https://franky5440-afk.github.io/onimusha/static/hero-poster.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "鬼武者：劍之道 攻略武庫 | Onimusha: Way of the Sword Guide Hub",
+  "url": "https://franky5440-afk.github.io/onimusha/",
+  "inLanguage": "zh-Hant",
+  "description": "鬼武者：劍之道 攻略武庫每日做攻略彙整，涵蓋 Boss 打法、配裝 Build、武器流派、收集要素、白金獎盃、流程任務與新手入門，並整理中文、English、日本語三語攻略、熱門影片、巴哈姆特討論與 X 推文，每日更新，查攻略不用再開十個分頁。"
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
@@ -101,7 +120,8 @@
     <div id="searchResults"></div>
   </section>
 
-  <section id="view-guides" class="view hidden">
+  <!-- 攻略區是預設分頁，初始不加 hidden：build 預渲染的靜態列表才看得到（JS 載入後重渲染覆蓋） -->
+  <section id="view-guides" class="view">
     <div class="view-head">
       <h2>全網攻略庫</h2>
       <span class="meta-time" data-meta="guides"></span>
@@ -123,7 +143,8 @@
       <div class="chip-row" id="guideChips"></div>
       <p class="result-count" id="guideCount"></p>
     </div>
-    <div id="guideSections"></div>
+    <div id="guideSections"><!--PRERENDER--></div>
+    <noscript><p class="empty-msg">本站攻略列表需要 JavaScript 才能篩選與搜尋；上方為最新中文攻略的靜態列表，點標題可直接前往原站閱讀。</p></noscript>
   </section>
 
   <section id="view-hot" class="view hidden">
