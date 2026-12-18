@@ -265,6 +265,9 @@ def write_seo_files(site_dir, today=None):
         encoding="utf-8",
     )
     (site_dir / "llms.txt").write_text(LLMS_TXT, encoding="utf-8")
+    # Google Search Console 驗證檔（勿刪，刪了驗證會失效）
+    (site_dir / "google7de6304cb8cc2ca7.html").write_text(
+        "google-site-verification: google7de6304cb8cc2ca7.html", encoding="utf-8")
 
 
 def main():
