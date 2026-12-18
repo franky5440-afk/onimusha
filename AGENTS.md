@@ -94,3 +94,5 @@ git add data/ && git -c core.editor=true rebase --continue && git push
 - 本機 cron 與雲端 Actions 雙排程並存是刻意設計，不要移除其中一個
 - `venv/`、`logs/`、`site/` 都不入 git
 - Hero 換圖規則見 `NELLI_HERO.md`：佔位可上線；Nelli 成品須 Frank 核准後才覆寫 `static/hero-onimusha.webp`
+- 攻略決策層（2026-12-18，照 nioh3 模式）：`build_site.py enrich()` 產出 `guides_all`／`category_stats`／影片 labels，只寫 site.json 不回寫 data/；enrich 顯示層以與 scraper 同步的關鍵字表重分類（舊 ja 資料誤標 weapon 的修正靠這層，改 `CATEGORIES` 時兩處一起改）
+- Hero 影片介面已預留（`static/hero.mp4`，poster 暫用 `hero-onimusha.webp` C2b 定稿圖）；影片檔放入前瀏覽器顯示 poster，`NELLI_HERO.md` 的換圖約束不變

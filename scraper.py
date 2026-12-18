@@ -79,13 +79,13 @@ def clean_tweet_text(text):
     return t
 
 CATEGORIES = [
-    ("boss", ["boss", "頭目", "尾王", "打法", "弱點", "怎麼打", "打不死", "攻略 boss"]),
-    ("build", ["build", "配裝", "流派", "詞綴", "恩寵", "強度", "最強", "傷害", "疊", "meta", "op ", "broken"]),
+    ("boss", ["boss", "ボス", "弱点", "撃破", "頭目", "尾王", "打法", "弱點", "怎麼打", "打不死", "攻略 boss"]),
+    ("build", ["build", "ビルド", "装備構成", "最強装備", "配裝", "流派", "詞綴", "恩寵", "強度", "最強", "傷害", "疊", "meta", "op ", "broken"]),
     ("weapon", ["武器", "太刀", "刀", "劍", "薙刀", "双刀", "雙刀", "槍", "弓", "銃", "一閃", "weapon", "katana", "sword", "spear", "bow", "rifle", "blade"]),
-    ("beginner", ["新手", "入門", "開局", "初期", "初學", "beginner", "tips", "basics", "starter", "getting started", "early game", "guide to"]),
-    ("walkthrough", ["流程", "主線", "支線", "任務", "章節", "全收集流程", "walkthrough", "mission", "chapter", "playthrough", "let's play"]),
-    ("collect", ["收集", "隱藏", "地點", "入手", "道具", "裝備", "location", "collectible", "item", "where to find", "shrine"]),
-    ("trophy", ["白金", "獎盃", "成就", "trophy", "achievement", "platinum", "100%"]),
+    ("beginner", ["新手", "初心者", "序盤", "始め方", "入門", "開局", "初期", "初學", "beginner", "tips", "basics", "starter", "getting started", "early game", "guide to"]),
+    ("walkthrough", ["流程", "攻略チャート", "進め方", "チャプター", "主線", "支線", "任務", "章節", "全收集流程", "walkthrough", "mission", "chapter", "playthrough", "let's play"]),
+    ("collect", ["收集", "収集", "コンプリート", "入手方法", "場所", "隱藏", "地點", "入手", "道具", "裝備", "location", "collectible", "item", "where to find", "shrine"]),
+    ("trophy", ["白金", "トロフィー", "実績", "獎盃", "成就", "trophy", "achievement", "platinum", "100%"]),
     ("news", ["更新", "dlc", "情報", "資料片", "改版", "patch", "update", "news", "review", "評價"]),
 ]
 
@@ -407,6 +407,7 @@ GUIDE_QUERIES = {
     "ja": [
         "鬼武者 剣の道 攻略", "鬼武者WS 攻略 wiki", "鬼武者 剣の道 ボス 攻略", "鬼武者 剣の道 ビルド",
         "鬼武者 剣の道 初心者 序盤", "鬼武者WS 武器 おすすめ", "鬼武者 剣の道 トロフィー", "鬼武者 一閃 攻略",
+        "鬼武者 剣の道 収集 コンプリート", "鬼武者 剣の道 攻略チャート 進め方",
     ],
 }
 
