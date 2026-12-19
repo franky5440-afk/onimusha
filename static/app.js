@@ -1,7 +1,7 @@
 /* ---------- 全站中英介面（內容資料不翻，只翻 UI；攻略標題維持原文） ---------- */
 const I18N = {
   zh: {
-    heroWordmark: "鬼武者：劍之道 攻略武庫", heroChip: "每日 08:00 自動更新",
+    heroChip: "每日 08:00 自動更新",
     heroTitle1: "鬼武者", heroTitle2: "劍之道", heroTitle3: "— 攻略武庫",
     heroLede: "攻略・影片・討論・推文，每日自動彙整成一處。<br>中文 / English / 日本語 三區並行，不必再開十個分頁。",
     heroCue: "探索武庫", heroCueAria: "往下看內容",
@@ -51,7 +51,7 @@ const I18N = {
     faqCat_收集要素: "收集要素", faqCat_系統機制: "系統機制", faqCat_一閃技巧: "一閃技巧",
   },
   en: {
-    heroWordmark: "Onimusha: Way of the Sword Guide Hub", heroChip: "Auto-updated daily at 08:00",
+    heroChip: "Auto-updated daily at 08:00",
     heroTitle1: "ONIMUSHA", heroTitle2: "WAY OF THE SWORD", heroTitle3: "— GUIDE HUB",
     heroLede: "Guides, videos, forum threads and posts, gathered in one place every day.<br>Chinese / English / Japanese sections side by side — no more ten open tabs.",
     heroCue: "Explore", heroCueAria: "Scroll to content",
@@ -70,7 +70,7 @@ const I18N = {
     tweetsTitle: "Onimusha: Way of the Sword Posts on X (Twitter)",
     faqTitle: "Guide Digest — Top Questions", faqFilterPlaceholder: "Filter questions…",
     storyTitle: "Story | Onimusha: Way of the Sword", storySpoilerLabel: "[Spoiler warning]",
-    storySpoilerText: "This chaptered novel retelling includes the main ending and key twists. Do not read if you have not finished the game. Continuing means you accept spoilers. An original retelling, not an official script. (Chinese only.)",
+    storySpoilerText: "This chaptered novel retelling includes the main ending and key twists. Do not read if you have not finished the game. Continuing means you accept spoilers. An original retelling, not an official script.",
     storyToc: "Contents", storyLoading: "Loading…",
     drawerAria: "Guide details", closeAria: "Close", footerNote: "Updated daily",
     cat_boss: "Boss Guides", cat_build: "Builds", cat_weapon: "Weapons", cat_beginner: "Beginner",
@@ -388,12 +388,15 @@ function renderStory() {
     return;
   }
   if (meta) meta.textContent = t("storyMeta", story.chapter_count || chapters.length);
+  const en = state.lang === "en";
+  const chTitle = (c) => (en && c.title_en) || c.title_zh || c.title || "";
+  const chHtml = (c) => (en && c.html_en) || c.html_zh || c.html || "";
   toc.innerHTML = `<h3 class="story-toc-title">${esc(t("storyToc"))}</h3><ol class="story-toc-list">${
-    chapters.map((c) => `<li><a href="#${esc(c.id)}">${esc(c.title)}</a></li>`).join("")
+    chapters.map((c) => `<li><a href="#${esc(c.id)}">${esc(chTitle(c))}</a></li>`).join("")
   }</ol>`;
   body.innerHTML = chapters.map((c) =>
     `<section class="story-chapter" id="${esc(c.id)}">
-      <div class="story-chapter-inner">${c.html}</div>
+      <div class="story-chapter-inner">${chHtml(c)}</div>
       <a class="story-back-toc" href="#storyToc">${esc(t("storyBackToc"))}</a>
     </section>`
   ).join("");
