@@ -4,11 +4,31 @@ import html
 import json
 import re
 import shutil
+import sys
 from collections import Counter
 from datetime import date
 from pathlib import Path
 
-import markdown as md_lib
+try:
+    import markdown as md_lib
+    HAS_MD = True
+except ImportError:
+    md_lib = None
+    HAS_MD = False
+
+try:
+    from opencc import OpenCC
+    _S2T = OpenCC("s2twp")
+except Exception as exc:  # opencc 未安裝/初始化失敗：降級原文輸出，不崩
+    _S2T = None
+    print(f"warning: OpenCC unavailable ({exc}); guides_zh kept as-is", file=sys.stderr)
+
+
+def s2t(text):
+    """簡轉繁（台灣用語 s2twp）；OpenCC 不可用或非字串時原樣回傳。"""
+    if _S2T is None or not isinstance(text, str) or not text:
+        return text
+    return _S2T.convert(text)
 
 BASE = Path(__file__).resolve().parent
 DATA = BASE / "data"
@@ -21,6 +41,7 @@ SECTIONS = [
     "videos_new_zh", "videos_new_en", "videos_new_ja",
     "bahamut",
     "tweets_zh", "tweets_en", "tweets_ja",
+    "faq",
     "meta",
 ]
 
@@ -46,7 +67,7 @@ STORY_PUBLISH = [
     "99_人物小傳與時間線.md",
 ]
 
-MD = md_lib.Markdown(extensions=["tables", "fenced_code", "nl2br", "sane_lists"])
+MD = md_lib.Markdown(extensions=["tables", "fenced_code", "nl2br", "sane_lists"]) if HAS_MD else None
 
 
 def chapter_id(filename: str) -> str:
@@ -66,6 +87,13 @@ def chapter_title(text: str, fallback: str) -> str:
 def build_story() -> dict:
     """Convert published chapter markdown → HTML payload for the 劇情小說 tab."""
     chapters = []
+    if not HAS_MD:
+        return {
+            "title": "鬼武者：劍之道｜章回小說",
+            "chapters": [],
+            "chapter_count": 0,
+            "error": "markdown 模組未安裝",
+        }
     if not STORY_SRC.is_dir():
         return {
             "title": "鬼武者：劍之道｜章回小說",
@@ -152,6 +180,17 @@ def _found_days_ago(raw, today):
 def enrich(merged, today=None):
     """就地補上 guides_all / category_stats / 影片 labels，回傳 merged。"""
     today = today or date.today()
+    # 中文攻略簡轉繁（顯示層）：只轉 merged 內的副本，不回寫 data/ 原始檔；
+    # 英文/日文區不動。分類在轉換後進行，繁體關鍵字才對得上。
+    if isinstance(merged.get("guides_zh"), list):
+        converted = []
+        for g in merged["guides_zh"]:
+            item = dict(g)
+            for field in ("title", "snippet"):
+                if isinstance(item.get(field), str):
+                    item[field] = s2t(item[field])
+            converted.append(item)
+        merged["guides_zh"] = converted
     guides_all = []
     for lang in ("zh", "en", "ja"):
         for g in merged.get(f"guides_{lang}") or []:
@@ -199,6 +238,7 @@ LLMS_TXT = """# 鬼武者：劍之道 攻略武庫 | Onimusha: Way of the Sword 
 - 熱門影片 TOP10 與最新影片：YouTube 攻略影片，同樣分中文、英文、日文三區。
 - 巴哈姆特討論區：鬼武者哈啦區（bsn=217）最新討論。
 - X 推文：含「鬼武者／Onimusha」的相關推文與官方帳號動態，分三語。
+- 攻略錦集：熱門問答純文字彙整，依新手入門／武器流派／Boss打法／收集要素／系統機制／一閃技巧分類，中英雙版，附來源連結。
 - 劇情小說：原創敘事改寫的章回小說體長稿（非官方劇本，含劇透）。
 
 ## 更新頻率
@@ -274,7 +314,7 @@ def main():
     merged = {}
     for name in SECTIONS:
         p = DATA / f"{name}.json"
-        merged[name] = json.loads(p.read_text(encoding="utf-8")) if p.exists() else ([] if name != "meta" else {})
+        merged[name] = json.loads(p.read_text(encoding="utf-8")) if p.exists() else ({} if name in ("meta", "faq") else [])
 
     enrich(merged)
     story = build_story()

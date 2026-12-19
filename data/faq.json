@@ -1,0 +1,376 @@
+{
+  "items": [
+    {
+      "id": "2026-12-19-01",
+      "date": "2026-12-19",
+      "category": "新手入門",
+      "question": "第一次玩選「劇情」還是「劍鬥」難度？中途能改嗎？",
+      "answer": "想先熟悉操作就選較寬容的劇情難度，熟悉動作遊戲再選劍鬥；兩者都能在破魔鏡的「變更難度」互換，不必在設定選單裡找。通關後解鎖的鬼殺難度則一旦選了就不能再降。",
+      "question_en": "Should a first run use Story or Action difficulty, and can I change it later?",
+      "answer_en": "Pick Story while learning the controls, or Action if you are comfortable with action games; you can switch between them at a Spirit Mirror under Change Difficulty Level, not in the settings menu. Carnage, unlocked after a clear, locks your choice for that run.",
+      "sources": [
+        {
+          "title": "Difficulty Guide — Onimusha GG Wiki",
+          "url": "https://onimushagg.wiki/difficulty-guide/"
+        },
+        {
+          "title": "How to Change the Difficulty Level — AltChar",
+          "url": "https://www.altchar.com/guides/onimusha-way-of-the-sword-how-to-change-the-difficulty-level-asjYy8N3ZyLg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-02",
+      "date": "2026-12-19",
+      "category": "新手入門",
+      "question": "新手最先該練哪個防禦動作？",
+      "answer": "順序建議是先學格擋看招，再練受け流し（化勁／招架），接著彈き（彈反）削力動，最後才練一閃。把敵人力動削空接崩し一閃，是新手最穩定的輸出路線，不必一開始就追求一閃。",
+      "question_en": "Which defensive move should a beginner learn first?",
+      "answer_en": "Learn in layers: guard to read attacks, then parry, then deflect to drain enemy stamina, and Issen last. Emptying stamina into a Break Issen is the beginner-friendly damage route, so there is no need to chase Issen from the start.",
+      "sources": [
+        {
+          "title": "Beginner Tips — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/beginner-tips/"
+        },
+        {
+          "title": "序盤攻略完全ガイド — 徹底攻略ゲーム図鑑",
+          "url": "https://chi-tara.com/onw_joban/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-03",
+      "date": "2026-12-19",
+      "category": "新手入門",
+      "question": "紅魂先買什麼比較不浪費？",
+      "answer": "先買生存與力動相關的強化，例如鬼燈袋容量、刀與籠手的力動傷害，再考慮解鎖吸魂相關能力，純傷害放後面。能穩定打出崩し一閃，比面板傷害更能縮短戰鬥。",
+      "question_en": "What should I buy first with red souls?",
+      "answer_en": "Buy survivability and stamina-related upgrades first, such as pouch capacity and sword/gauntlet stamina damage, then soul-absorption skills, with raw damage later. Landing Break Issen reliably shortens fights more than sheet damage.",
+      "sources": [
+        {
+          "title": "Beginner Tips — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/beginner-tips/"
+        },
+        {
+          "title": "序盤攻略完全ガイド — 徹底攻略ゲーム図鑑",
+          "url": "https://chi-tara.com/onw_joban/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-04",
+      "date": "2026-12-19",
+      "category": "新手入門",
+      "question": "看不懂敵人出招該怎麼應對，有輔助選項嗎？",
+      "answer": "可以開啟動作提示（Action Prompts），遊戲會提示該用哪種應對方式，你只需要專心看時機。劇情與劍鬥難度都能獨立開關提示，先開著學、熟了再關也不影響進度。",
+      "question_en": "Is there an assist if I cannot read enemy attacks?",
+      "answer_en": "Turn on Action Prompts and the game shows which response an attack calls for, leaving you to learn the timing. Prompts can be toggled independently on Story and Action, so learn with them on and switch them off later.",
+      "sources": [
+        {
+          "title": "Difficulty Guide — Onimusha GG Wiki",
+          "url": "https://onimushagg.wiki/difficulty-guide/"
+        },
+        {
+          "title": "Walkthrough — GuruGamer",
+          "url": "https://www.gurugamer.ru/en/articles/prohozhdenie-onimusha-way-of-the-sword.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-05",
+      "date": "2026-12-19",
+      "category": "武器流派",
+      "question": "本作可以換主武器嗎？武器流派怎麼分？",
+      "answer": "主武器就是一把刀，靠單手／雙手攻擊與強化成長，沒有可替換的主武器清單。流派差異主要來自七種鬼之武具與御守搭配，戰鬥中依敵人與場面切換武具。",
+      "question_en": "Can I swap my main weapon, and where do builds come from?",
+      "answer_en": "Your main weapon is one katana, grown through one- and two-handed attacks and upgrades, with no roster to swap. Build variety comes from the seven Oni Armaments and charms, switched mid-fight to suit the enemy and situation.",
+      "sources": [
+        {
+          "title": "Weapons List — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/weapons/"
+        },
+        {
+          "title": "武器一覧と使い分け — JPGameZ",
+          "url": "https://jpgamez.com/games/way-of-the-sword/1315/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-06",
+      "date": "2026-12-19",
+      "category": "武器流派",
+      "question": "鬼之剛弓和鬼之武具差在哪？",
+      "answer": "剛弓是常時可用的遠程武器，不耗鬼力也沒有箭數限制，還能射斷繩索、結界與 Boss 弱點。鬼之武具則是消耗青魂累積的鬼力召喚的大招，每種有各自適合的場面。",
+      "question_en": "What is the difference between the Oni Bow and Oni Armaments?",
+      "answer_en": "The Oni Bow is an always-available ranged weapon that spends no Oni Power and has unlimited arrows, and it shoots cords, barriers and boss weak points. Oni Armaments are summoned specials paid for with Oni Power built from blue souls, each suited to different situations.",
+      "sources": [
+        {
+          "title": "武器一覧と使い分け — JPGameZ",
+          "url": "https://jpgamez.com/games/way-of-the-sword/1315/"
+        },
+        {
+          "title": "Boss Guide & Best Weapons — vAnother Level",
+          "url": "https://vanotherlevel.com/onimusha-way-of-the-sword-boss-guide-best-weapons-enemies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-07",
+      "date": "2026-12-19",
+      "category": "武器流派",
+      "question": "群戰、Boss、殘血時各該用哪種鬼之武具？",
+      "answer": "群戰用風巻掃周圍，硬敵與 Boss 用地鳴大槌削力動，殘血或想穩住節奏時用雙刀二天，命中能產黃魂回血。武具隨時可切換，依當下缺的是清場、削力動還是續航來選。",
+      "question_en": "Which Oni Armament fits crowds, bosses, and low health?",
+      "answer_en": "Use Wind-Whipper to sweep crowds, Earth-Shakers to crush boss stamina, and the Two Celestials when low on health, since their hits release yellow souls for healing. Armaments can be switched freely, so pick by whether you need clearing, stamina damage, or sustain.",
+      "sources": [
+        {
+          "title": "Weapons List — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/weapons/"
+        },
+        {
+          "title": "武器一覧と使い分け — JPGameZ",
+          "url": "https://jpgamez.com/games/way-of-the-sword/1315/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-08",
+      "date": "2026-12-19",
+      "category": "Boss打法",
+      "question": "第一個 Boss 佐佐木巖流怎麼打？",
+      "answer": "把他當招架考試：刀招大多可化勁應對，腳踢與抓取則閃避，頭盔掉落後新增的抓取與跳斬要特別留意。不要給他喘息時間，停手太久他的力動會回復。",
+      "question_en": "How do I beat Sasaki Ganryu, the first boss?",
+      "answer_en": "Treat him as a parry exam: most sword swings can be parried, while kicks and grabs should be dodged, especially the grab and leaping strike added after his helmet comes off. Keep the pressure on, because his stamina recovers if you give him room to breathe.",
+      "sources": [
+        {
+          "title": "Walkthrough — GuruGamer",
+          "url": "https://www.gurugamer.ru/en/articles/prohozhdenie-onimusha-way-of-the-sword.html"
+        },
+        {
+          "title": "Boss Guide & Best Weapons — vAnother Level",
+          "url": "https://vanotherlevel.com/onimusha-way-of-the-sword-boss-guide-best-weapons-enemies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-09",
+      "date": "2026-12-19",
+      "category": "Boss打法",
+      "question": "打大唾拉（Daidara）為什麼要一直吸魂？",
+      "answer": "場上漂浮的魂若不吸，大唾拉會吞掉並強化自己，所以拉開距離後優先吸魂再輸出。他的揮砍可化勁，腳踹與頭槌用閃避，崩し一閃時可瞄準腿部或紫色弱點。",
+      "question_en": "Why do I need to keep absorbing souls against Daidara?",
+      "answer_en": "Souls left floating get devoured by Daidara and power him up, so absorb them whenever you create space before going back on offence. Parry his sweeps, dodge the kick and overhead smash, and aim Break Issen at his legs or the purple weak point.",
+      "sources": [
+        {
+          "title": "Walkthrough — GuruGamer",
+          "url": "https://www.gurugamer.ru/en/articles/prohozhdenie-onimusha-way-of-the-sword.html"
+        },
+        {
+          "title": "Boss Guide & Best Weapons — vAnother Level",
+          "url": "https://vanotherlevel.com/onimusha-way-of-the-sword-boss-guide-best-weapons-enemies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-10",
+      "date": "2026-12-19",
+      "category": "Boss打法",
+      "question": "Boss 戰的通用原則是什麼？",
+      "answer": "先分清招式：發光武器招只能化勁或彈反，發光手的抓取不能擋、要閃；用彈反削空力動後接崩し一閃。另外很多 Boss 有氣球、繩索或蓄力弱點，記得用剛弓射。",
+      "question_en": "What are the general rules for boss fights?",
+      "answer_en": "Sort attacks first: glowing weapon strikes must be parried or deflected, while glowing-hand grabs cannot be blocked and must be dodged; drain stamina with deflects, then spend the break on Break Issen. Many bosses also have a balloon, cord or charge-up weak point meant for the Oni Bow.",
+      "sources": [
+        {
+          "title": "Boss Guide & Best Weapons — vAnother Level",
+          "url": "https://vanotherlevel.com/onimusha-way-of-the-sword-boss-guide-best-weapons-enemies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-11",
+      "date": "2026-12-19",
+      "category": "Boss打法",
+      "question": "崩し一閃的紅色與紫色標記選哪個？",
+      "answer": "紅色標記傷害最高，紫色標記傷害較低但掉大量魂。平常選紅色打傷害，接近強化門檻、缺紅魂時再選紫色補資源。",
+      "question_en": "Red or purple mark on a boss Break Issen?",
+      "answer_en": "Red marks deal the most damage, while purple marks deal less but drop far more souls. Default to red for damage, and take purple when you are close to an upgrade threshold and need the souls.",
+      "sources": [
+        {
+          "title": "Combat Basics — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/combat-basics/"
+        },
+        {
+          "title": "Boss Guide & Best Weapons — vAnother Level",
+          "url": "https://vanotherlevel.com/onimusha-way-of-the-sword-boss-guide-best-weapons-enemies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-12",
+      "date": "2026-12-19",
+      "category": "收集要素",
+      "question": "收集要素有哪些？狛犬與幻魔雜記各多少？",
+      "answer": "主要收集包含 36 隻狛犬、23 份幻魔雜記與 7 種鬼之武具，另外還有鬼燈袋、御守與強化素材。狛犬在解放區域並打贏 Boss 後會以腳印圖示顯示，方便回頭補齊。",
+      "question_en": "What are the main collectibles, and how many Lion Dogs and Genma Notes are there?",
+      "answer_en": "The main sets are 36 Lion Dogs, 23 Genma Notes and 7 Oni Armaments, plus pouches, charms and upgrade materials. Lion Dogs appear as pawprint icons once an area is liberated and its boss beaten, which makes cleanup easier.",
+      "sources": [
+        {
+          "title": "All Collectible Locations — PixelForge Guides",
+          "url": "https://www.pixelforgeguides.com/onimusha-way-of-the-sword-collectibles-guide.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-13",
+      "date": "2026-12-19",
+      "category": "收集要素",
+      "question": "鬼之武具會錯過嗎？沒拿到的話還能回頭嗎？",
+      "answer": "七種武具在最終任務前的不可逆點之前都還能回去拿，剛弓與風巻是劇情必得、其餘在寶箱裡。通關後選「繼續」也會回到最終任務前，建議在不可逆點前留一個手動存檔。",
+      "question_en": "Can I miss Oni Armaments, or go back for them?",
+      "answer_en": "All seven stay reachable until the point of no return before the final mission; the bow and Wind-Whipper come from the story and the rest sit in chests. Continue after the credits also drops you back before the final mission, and keeping a manual save there is wise.",
+      "sources": [
+        {
+          "title": "Oni Armaments — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.org/oni-armaments/"
+        },
+        {
+          "title": "All Collectible Locations — PixelForge Guides",
+          "url": "https://www.pixelforgeguides.com/onimusha-way-of-the-sword-collectibles-guide.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-14",
+      "date": "2026-12-19",
+      "category": "收集要素",
+      "question": "隱藏寶箱怎麼找？",
+      "answer": "多數實體收集品放在要用鬼力顯現的寶箱裡，靠近隱藏位置寶箱才會出現。解鎖眼覺醒的「寶物」系能力後更容易掃到隱藏寶箱，籠手靠近時也會發光提示。",
+      "question_en": "How do I find hidden chests?",
+      "answer_en": "Most physical collectibles sit in chests revealed with Oni Power, appearing only when you stand near the hidden spot. Oni Vision treasure skills make them far easier to sweep for, and the gauntlet glows near them as a hint.",
+      "sources": [
+        {
+          "title": "All Collectible Locations — PixelForge Guides",
+          "url": "https://www.pixelforgeguides.com/onimusha-way-of-the-sword-collectibles-guide.html"
+        },
+        {
+          "title": "Weapons List — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/weapons/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-15",
+      "date": "2026-12-19",
+      "category": "系統機制",
+      "question": "四種顏色的魂各有什麼用？",
+      "answer": "紅魂用於強化技能與裝備，黃魂回復體力，藍魂累積鬼力供鬼之武具使用，紫魂累積鬼覺醒槽。吸魂時雖能移動但無法攻擊或防禦，要先拉開安全距離再吸。",
+      "question_en": "What does each soul colour do?",
+      "answer_en": "Red souls buy and enhance skills and equipment, yellow restores health, blue fills the Oni Power gauge for armaments, and purple fills the Oni Awakening gauge. You can move while absorbing but cannot attack or defend, so create a safe opening first.",
+      "sources": [
+        {
+          "title": "Combat Basics — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/combat-basics/"
+        },
+        {
+          "title": "武器一覧と使い分け — JPGameZ",
+          "url": "https://jpgamez.com/games/way-of-the-sword/1315/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-16",
+      "date": "2026-12-19",
+      "category": "系統機制",
+      "question": "一直按住格擋有什麼問題？",
+      "answer": "格擋雖能擋全方向攻擊，但會持續消耗自己的力動，耗盡就破防任人宰割。格擋適合短暫爭取看招時間，主要防禦還是化勁、彈反與見切閃避的輪替。",
+      "question_en": "What is wrong with holding guard all the time?",
+      "answer_en": "Guard blocks from every direction but steadily drains your own stamina, and an empty gauge means a guard break. Use it in short bursts to buy reading time, and rely on parry, deflect and reflex dodge as your main defence.",
+      "sources": [
+        {
+          "title": "Beginner Tips — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/beginner-tips/"
+        },
+        {
+          "title": "Combat Guide — Onimusha Guide",
+          "url": "https://www.onimusha-guide.com/combat/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-17",
+      "date": "2026-12-19",
+      "category": "系統機制",
+      "question": "二周目（NG+）會繼承什麼？",
+      "answer": "能力、御守、鬼燈袋與鬼之武具等大多會繼承，但裝備強化與部分任務進度不會帶過去，所以鬼殺二周目仍是一趟扎實的重跑。想衝白金的話，鬼殺通關是必要條件之一。",
+      "question_en": "What carries over into New Game+?",
+      "answer_en": "Abilities, charms, healing pouches and Oni Armaments mostly carry over, but equipment upgrades and mission progress do not, so a Carnage NG+ is still a genuine fresh run. Clearing Carnage is also required on the road to the platinum.",
+      "sources": [
+        {
+          "title": "How to Change the Difficulty Level — AltChar",
+          "url": "https://www.altchar.com/guides/onimusha-way-of-the-sword-how-to-change-the-difficulty-level-asjYy8N3ZyLg"
+        },
+        {
+          "title": "【心得】鬼武者 劍之道 白金心得 — 巴哈姆特",
+          "url": "https://forum.gamer.com.tw/C.php?bsn=217&snA=12475&tnum=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-18",
+      "date": "2026-12-19",
+      "category": "一閃技巧",
+      "question": "一閃的時機怎麼抓？",
+      "answer": "一閃是在敵人攻擊命中的前一瞬按攻擊，窗口比化勁更嚴：太早變成普通攻擊，太晚就吃招。先拿持刀的人形幻魔練習，他們武器發白光的提示最清楚，再挑戰 Boss。",
+      "question_en": "How do I time an Issen?",
+      "answer_en": "Press attack a split second before the enemy strike lands; the window is stricter than a parry, so too early becomes a normal attack and too late means taking the hit. Practise on human-sized swordsmen first, whose white weapon flash is the clearest tell, before trying it on bosses.",
+      "sources": [
+        {
+          "title": "Boss Guide & Best Weapons — vAnother Level",
+          "url": "https://vanotherlevel.com/onimusha-way-of-the-sword-boss-guide-best-weapons-enemies/"
+        },
+        {
+          "title": "Combat Guide — Onimusha Guide",
+          "url": "https://www.onimusha-guide.com/combat/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-19",
+      "date": "2026-12-19",
+      "category": "一閃技巧",
+      "question": "連續一閃（連鎖一閃）怎麼觸發？",
+      "answer": "學會連鎖一閃能力後，成功一閃時再按攻擊，就能把一閃連到附近的下一個敵人，每連一段時機要求更嚴。敵人密集時收益最高，單挑 Boss 則用不太到。",
+      "question_en": "How does Chain Issen work?",
+      "answer_en": "Once the skill is learned, attacking again as an Issen lands carries it to a nearby enemy, with each link demanding tighter timing. It pays off most in crowds and rarely matters in one-on-one boss fights.",
+      "sources": [
+        {
+          "title": "Combat Basics — Onimusha Way of the Sword",
+          "url": "https://onimushawayofthesword.pro/guides/combat-basics/"
+        },
+        {
+          "title": "Combat Guide — Onimusha Guide",
+          "url": "https://www.onimusha-guide.com/combat/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-20",
+      "date": "2026-12-19",
+      "category": "一閃技巧",
+      "question": "所有攻擊都該用一閃應對嗎？",
+      "answer": "不必。衝撞、抓取與許多徒手或屬性攻擊更適合閃避，發光武器招則先用化勁或彈反穩住。只挑大振幅、提示清楚的招式狙擊一閃，收益與風險最划算。",
+      "question_en": "Should every attack be answered with Issen?",
+      "answer_en": "No. Charges, grabs and many unarmed or elemental attacks are better dodged, and glowing weapon strikes are safer answered with parry or deflect first. Snipe Issen only on big, clearly telegraphed swings for the best risk-reward.",
+      "sources": [
+        {
+          "title": "Boss Guide & Best Weapons — vAnother Level",
+          "url": "https://vanotherlevel.com/onimusha-way-of-the-sword-boss-guide-best-weapons-enemies/"
+        },
+        {
+          "title": "序盤攻略完全ガイド — 徹底攻略ゲーム図鑑",
+          "url": "https://chi-tara.com/onw_joban/"
+        }
+      ]
+    }
+  ]
+}

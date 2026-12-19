@@ -688,3 +688,45 @@ body.drawer-open { overflow: hidden; }
 /* hero 影片修正：舊靜態圖層（wall/img）蓋在影片上，隱藏之 */
 .hero-wall, .hero-img { display: none !important; }
 .hero-video { z-index: 1; }
+
+/* ---------- 全站中英切換（header）＋攻略錦集＋hero CTA（比照 diablo4） ---------- */
+.lang-toggle { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.lang-btn { background: transparent; color: var(--muted); border: none; padding: 6px 12px; font-size: 13px; }
+.lang-btn.is-active { background: var(--card2); color: var(--gold-hi); }
+.site-lang-toggle { flex-shrink: 0; }
+.site-lang-toggle .lang-btn { padding: 7px 14px; }
+.faq-item { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 12px; }
+.faq-q { font-size: 16px; line-height: 1.5; margin-bottom: 8px; color: var(--gold-hi); }
+.faq-a { font-size: 15px; line-height: 1.7; color: var(--text); white-space: pre-wrap; }
+.faq-foot { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.faq-foot a { color: var(--gold-soft); text-decoration: underline; }
+#faqList .group-title, #searchResults .group-title { font-size: 16px; font-weight: 700; color: var(--gold-hi); margin: 24px 0 12px; }
+#faqList .group-title:first-child { margin-top: 0; }
+
+/* hero CTA 7 格：緊湊單列，標籤與箭頭不超出框外（grid minmax(0,1fr) 照 diablo4） */
+.hero-ui { grid-template-rows: auto 1fr auto auto; }
+.cta-grid {
+  width: 100%; display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px;
+  text-align: left;
+  opacity: 0; animation: heroFadeUp 1000ms var(--ease) 1650ms forwards;
+}
+.cta-card {
+  min-width: 0; overflow: hidden; white-space: nowrap;
+  background: rgba(11, 10, 12, .55);
+  border: 1px solid rgba(184, 146, 58, .35);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  color: var(--text); border-radius: 10px;
+  padding: 10px 8px; display: flex; align-items: center; gap: 5px;
+  font-size: 12.5px; transition: border-color .15s, transform .15s, background .15s;
+}
+.cta-card:hover { border-color: var(--gold-hi); background: rgba(26, 23, 20, .8); transform: translateY(-1px); }
+.cta-card > span[data-i18n] { min-width: 0; overflow: visible; }
+.cta-index { font-family: "Cormorant Garamond", serif; color: var(--gold-hi); font-weight: 700; font-size: 10px; flex-shrink: 0; }
+.cta-arrow { margin-left: auto; color: var(--gold); opacity: .8; flex-shrink: 0; font-size: 16px; }
+@media (max-width: 1100px) { .cta-index { display: none; } }
+@media (max-width: 900px) {
+  .cta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cta-index { display: inline; }
+}
+@media (prefers-reduced-motion: reduce) { .cta-grid { opacity: 1 !important; } }

@@ -46,23 +46,31 @@
 
   <div class="hero-ui">
     <div class="hero-top">
-      <span class="hero-wordmark">鬼武者：劍之道 攻略武庫</span>
-      <span class="hero-chip">每日 08:00 自動更新</span>
+      <span class="hero-wordmark" data-i18n="heroWordmark">鬼武者：劍之道 攻略武庫</span>
+      <span class="hero-chip" data-i18n="heroChip">每日 08:00 自動更新</span>
     </div>
 
     <p class="hero-title" id="heroTitle">
-      <span class="line"><span style="animation-delay:.55s">鬼武者</span></span>
-      <span class="line"><span style="animation-delay:.70s">劍之道</span></span>
-      <span class="line"><span style="animation-delay:.85s" class="hero-dim">— 攻略武庫</span></span>
+      <span class="line"><span style="animation-delay:.55s" data-i18n="heroTitle1">鬼武者</span></span>
+      <span class="line"><span style="animation-delay:.70s" data-i18n="heroTitle2">劍之道</span></span>
+      <span class="line"><span style="animation-delay:.85s" class="hero-dim" data-i18n="heroTitle3">— 攻略武庫</span></span>
     </p>
 
     <div class="hero-foot">
-      <p class="hero-lede">攻略・影片・討論・推文，每日自動彙整成一處。<br>
-         中文 / English / 日本語 三區並行，不必再開十個分頁。</p>
-      <a class="hero-cue" href="#tabs" aria-label="往下看內容">
-        <span>探索武庫</span>
+      <p class="hero-lede" data-i18n-html="heroLede">攻略・影片・討論・推文，每日自動彙整成一處。<br>中文 / English / 日本語 三區並行，不必再開十個分頁。</p>
+      <a class="hero-cue" href="#tabs" data-i18n-aria="heroCueAria" aria-label="往下看內容">
+        <span data-i18n="heroCue">探索武庫</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg>
       </a>
+    </div>
+    <div class="cta-grid" aria-label="Explore Onimusha content">
+      <button class="cta-card" type="button" data-tab="guides"><span class="cta-index">01</span><span data-i18n="ctaGuides">攻略庫</span><span class="cta-arrow">↗</span></button>
+      <button class="cta-card" type="button" data-tab="hot"><span class="cta-index">02</span><span data-i18n="ctaHot">熱門影片</span><span class="cta-arrow">↗</span></button>
+      <button class="cta-card" type="button" data-tab="new"><span class="cta-index">03</span><span data-i18n="ctaNew">最新影片</span><span class="cta-arrow">↗</span></button>
+      <button class="cta-card" type="button" data-tab="bahamut"><span class="cta-index">04</span><span data-i18n="ctaBahamut">巴哈討論</span><span class="cta-arrow">↗</span></button>
+      <button class="cta-card" type="button" data-tab="tweets"><span class="cta-index">05</span><span data-i18n="ctaTweets">X 推文</span><span class="cta-arrow">↗</span></button>
+      <button class="cta-card" type="button" data-tab="faq"><span class="cta-index">06</span><span data-i18n="ctaFaq">攻略錦集</span><span class="cta-arrow">↗</span></button>
+      <button class="cta-card" type="button" data-tab="story"><span class="cta-index">07</span><span data-i18n="ctaStory">劇情小說</span><span class="cta-arrow">↗</span></button>
     </div>
   </div>
 
@@ -73,40 +81,48 @@
     <div class="brand">
       <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.4 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg>
       <div class="brand-text">
-        <h1>鬼武者<span>劍之道</span>攻略武庫</h1>
+        <h1 data-i18n-html="brandTitle">鬼武者<span>劍之道</span>攻略武庫</h1>
         <p>ONIMUSHA · WAY OF THE SWORD</p>
       </div>
     </div>
     <form class="search-box" id="searchForm" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-      <input type="search" id="searchInput" placeholder="搜尋攻略、影片、討論、推文…" autocomplete="off">
-      <button type="submit" class="btn-gold">搜尋</button>
+      <input type="search" id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="搜尋攻略、影片、討論、推文…" autocomplete="off">
+      <button type="submit" class="btn-gold" data-i18n="searchBtn">搜尋</button>
     </form>
+    <span class="lang-toggle site-lang-toggle" role="group" aria-label="介面語言 / UI language">
+      <button type="button" class="lang-btn is-active" data-site-lang="zh">中文</button>
+      <button type="button" class="lang-btn" data-site-lang="en">English</button>
+    </span>
   </div>
   <nav class="tabs" id="tabs">
     <button class="tab active" data-tab="guides">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      攻略庫
+      <span data-i18n="tabGuides">攻略庫</span>
     </button>
     <button class="tab" data-tab="hot">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 8-3.6 8-8 0-4.9-3.6-8.5-5.7-10.5-.5-.5-1.3-.1-1.3.6C13 6.5 11 8 10 8c-.8 0-1-.7-1-1.5 0-.7-.8-1-1.3-.6C5.5 8 4 10.7 4 14c0 4.4 3.6 8 8 8z"/></svg>
-      熱門影片 TOP10
+      <span data-i18n="tabHot">熱門影片 TOP10</span>
     </button>
     <button class="tab" data-tab="new">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-      最新影片
+      <span data-i18n="tabNew">最新影片</span>
     </button>
     <button class="tab" data-tab="bahamut">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>
-      巴哈討論區
+      <span data-i18n="tabBahamut">巴哈討論區</span>
     </button>
     <button class="tab" data-tab="tweets">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-      X 推文
+      <span data-i18n="tabTweets">X 推文</span>
+    </button>
+    <button class="tab" data-tab="faq">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+      <span data-i18n="tabFaq">攻略錦集</span>
     </button>
     <button class="tab" data-tab="story">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></svg>
-      劇情小說
+      <span data-i18n="tabStory">劇情小說</span>
     </button>
   </nav>
 </header>
@@ -115,7 +131,7 @@
   <section id="view-search" class="view hidden">
     <div class="view-head">
       <h2 id="searchTitle"></h2>
-      <button class="btn-clear" id="clearSearch">✕ 清除搜尋</button>
+      <button class="btn-clear" id="clearSearch" data-i18n="clearSearch">✕ 清除搜尋</button>
     </div>
     <div id="searchResults"></div>
   </section>
@@ -123,43 +139,43 @@
   <!-- 攻略區是預設分頁，初始不加 hidden：build 預渲染的靜態列表才看得到（JS 載入後重渲染覆蓋） -->
   <section id="view-guides" class="view">
     <div class="view-head">
-      <h2>全網攻略庫</h2>
+      <h2 data-i18n="guidesTitle">全網攻略庫</h2>
       <span class="meta-time" data-meta="guides"></span>
     </div>
     <div class="controls">
       <div class="filter-row">
         <div class="pill-group" data-lang-for="guides">
-          <button class="pill active" data-lang="zh">中文區</button>
+          <button class="pill active" data-lang="zh" data-i18n="pillZh">中文區</button>
           <button class="pill" data-lang="en">English</button>
           <button class="pill" data-lang="ja">日本語</button>
         </div>
-        <input type="search" id="guideKeyword" class="filter-input" placeholder="關鍵字過濾（標題＋摘要）…" autocomplete="off">
-        <select id="guideSource" class="filter-select" aria-label="來源篩選"></select>
-        <select id="guideSort" class="filter-select" aria-label="排序">
-          <option value="found">最近新增</option>
-          <option value="title">標題</option>
+        <input type="search" id="guideKeyword" class="filter-input" data-i18n-placeholder="guideKeywordPlaceholder" placeholder="關鍵字過濾（標題＋摘要）…" autocomplete="off">
+        <select id="guideSource" class="filter-select" data-i18n-aria="guideSourceAria" aria-label="來源篩選"></select>
+        <select id="guideSort" class="filter-select" data-i18n-aria="sortAria" aria-label="排序">
+          <option value="found" data-i18n="sortFound">最近新增</option>
+          <option value="title" data-i18n="sortTitle">標題</option>
         </select>
       </div>
       <div class="chip-row" id="guideChips"></div>
       <p class="result-count" id="guideCount"></p>
     </div>
     <div id="guideSections"><!--PRERENDER--></div>
-    <noscript><p class="empty-msg">本站攻略列表需要 JavaScript 才能篩選與搜尋；上方為最新中文攻略的靜態列表，點標題可直接前往原站閱讀。</p></noscript>
+    <noscript><p class="empty-msg" data-i18n="noscriptMsg">本站攻略列表需要 JavaScript 才能篩選與搜尋；上方為最新中文攻略的靜態列表，點標題可直接前往原站閱讀。</p></noscript>
   </section>
 
   <section id="view-hot" class="view hidden">
     <div class="view-head">
-      <h2>熱門攻略影片 TOP 10</h2>
+      <h2 data-i18n="hotTitle">熱門攻略影片 TOP 10</h2>
       <span class="meta-time" data-meta="videos_hot"></span>
     </div>
     <div class="controls">
       <div class="filter-row">
       <div class="pill-group" data-lang-for="hot">
-        <button class="pill active" data-lang="zh">中文區</button>
+        <button class="pill active" data-lang="zh" data-i18n="pillZh">中文區</button>
         <button class="pill" data-lang="en">English</button>
         <button class="pill" data-lang="ja">日本語</button>
       </div>
-      <label class="filter-check"><input type="checkbox" id="hotQualityOnly"> 只看教學／無傷</label>
+      <label class="filter-check"><input type="checkbox" id="hotQualityOnly"> <span data-i18n="qualityOnly">只看教學／無傷</span></label>
       </div>
     </div>
     <div class="video-grid" id="hotGrid"></div>
@@ -167,17 +183,17 @@
 
   <section id="view-new" class="view hidden">
     <div class="view-head">
-      <h2>最新發布攻略影片</h2>
+      <h2 data-i18n="newTitle">最新發布攻略影片</h2>
       <span class="meta-time" data-meta="videos_new"></span>
     </div>
     <div class="controls">
       <div class="filter-row">
       <div class="pill-group" data-lang-for="new">
-        <button class="pill active" data-lang="zh">中文區</button>
+        <button class="pill active" data-lang="zh" data-i18n="pillZh">中文區</button>
         <button class="pill" data-lang="en">English</button>
         <button class="pill" data-lang="ja">日本語</button>
       </div>
-      <label class="filter-check"><input type="checkbox" id="newQualityOnly"> 只看教學／無傷</label>
+      <label class="filter-check"><input type="checkbox" id="newQualityOnly"> <span data-i18n="qualityOnly">只看教學／無傷</span></label>
       </div>
     </div>
     <div class="video-grid" id="newGrid"></div>
@@ -185,7 +201,7 @@
 
   <section id="view-bahamut" class="view hidden">
     <div class="view-head">
-      <h2>巴哈姆特 鬼武者哈啦區 — 最新討論</h2>
+      <h2 data-i18n="bahamutTitle">巴哈姆特 鬼武者哈啦區 — 最新討論</h2>
       <span class="meta-time" data-meta="bahamut"></span>
     </div>
     <div class="thread-list" id="bahaList"></div>
@@ -193,12 +209,12 @@
 
   <section id="view-tweets" class="view hidden">
     <div class="view-head">
-      <h2>X（Twitter）鬼武者：劍之道 相關推文</h2>
+      <h2 data-i18n="tweetsTitle">X（Twitter）鬼武者：劍之道 相關推文</h2>
       <span class="meta-time" data-meta="tweets"></span>
     </div>
     <div class="controls">
       <div class="pill-group" data-lang-for="tweets">
-        <button class="pill active" data-lang="zh">中文區</button>
+        <button class="pill active" data-lang="zh" data-i18n="pillZh">中文區</button>
         <button class="pill" data-lang="en">English</button>
         <button class="pill" data-lang="ja">日本語</button>
       </div>
@@ -206,31 +222,44 @@
     <div class="tweet-list" id="tweetList"></div>
   </section>
 
+  <section id="view-faq" class="view hidden">
+    <div class="view-head">
+      <h2 data-i18n="faqTitle">攻略錦集 — 熱門問答</h2>
+      <span class="meta-time" id="faqMeta"></span>
+    </div>
+    <div class="controls">
+      <div class="filter-row">
+        <div class="pill-group" id="faqCats"></div>
+        <input type="search" id="faqFilterText" class="filter-input" data-i18n-placeholder="faqFilterPlaceholder" placeholder="篩選問題關鍵字…" autocomplete="off">
+      </div>
+    </div>
+    <div id="faqList"></div>
+  </section>
+
   <section id="view-story" class="view hidden">
     <div class="view-head">
-      <h2>劇情小說｜鬼武者：劍之道</h2>
+      <h2 data-i18n="storyTitle">劇情小說｜鬼武者：劍之道</h2>
       <span class="meta-time" id="storyMeta"></span>
     </div>
     <div class="story-spoiler" id="storySpoiler" role="alert">
-      <strong>【劇透警告】</strong>
-      本章回小說體長稿含主線結局與關鍵反轉。未通關或不欲知曉劇情者請勿閱讀。繼續瀏覽即視為接受劇透。
-      原創敘事改寫，非官方劇本。
+      <strong data-i18n="storySpoilerLabel">【劇透警告】</strong>
+      <span data-i18n="storySpoilerText">本章回小說體長稿含主線結局與關鍵反轉。未通關或不欲知曉劇情者請勿閱讀。繼續瀏覽即視為接受劇透。原創敘事改寫，非官方劇本。</span>
     </div>
-    <nav class="story-toc" id="storyToc" aria-label="章回目錄"></nav>
+    <nav class="story-toc" id="storyToc" data-i18n-aria="storyToc" aria-label="章回目錄"></nav>
     <article class="story-body" id="storyBody">
-      <p class="empty-msg">載入中…</p>
+      <p class="empty-msg" data-i18n="storyLoading">載入中…</p>
     </article>
   </section>
 </main>
 
 <div class="drawer-backdrop hidden" id="guideDrawerBackdrop"></div>
-<aside class="guide-drawer hidden" id="guideDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
-  <button class="drawer-close" id="drawerClose" aria-label="關閉">✕</button>
+<aside class="guide-drawer hidden" id="guideDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" data-i18n-aria="drawerAria" aria-label="攻略詳情">
+  <button class="drawer-close" id="drawerClose" data-i18n-aria="closeAria" aria-label="關閉">✕</button>
   <div id="drawerBody"></div>
 </aside>
 
 <footer class="site-footer">
-  <p>資料每日自動更新</p>
+  <p data-i18n="footerNote">資料每日自動更新</p>
   <p id="lastRun"></p>
 </footer>
 
