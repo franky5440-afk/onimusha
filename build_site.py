@@ -101,6 +101,13 @@ def build_story() -> dict:
             "error": "content/story 目錄不存在",
         }
 
+    en_by_num = {}
+    en_dir = STORY_SRC / "en"
+    if en_dir.is_dir():
+        for ep in sorted(en_dir.glob("*.md")):
+            m = re.match(r"^(\d+)", ep.stem)
+            if m:
+                en_by_num[m.group(1)] = ep
     for fname in STORY_PUBLISH:
         path = STORY_SRC / fname
         if not path.exists():
@@ -109,11 +116,23 @@ def build_story() -> dict:
         title = chapter_title(raw, Path(fname).stem)
         MD.reset()
         html = MD.convert(raw)
+        title_en, html_en = "", ""
+        m = re.match(r"^(\d+)", Path(fname).stem)
+        ep = en_by_num.get(m.group(1)) if m else None
+        if ep is not None:
+            raw_en = ep.read_text(encoding="utf-8")
+            title_en = chapter_title(raw_en, ep.stem)
+            MD.reset()
+            html_en = MD.convert(raw_en)
         chapters.append({
             "id": chapter_id(fname),
             "file": fname,
             "title": title,
             "html": html,
+            "title_zh": title,
+            "html_zh": html,
+            "title_en": title_en,
+            "html_en": html_en,
         })
 
     return {
